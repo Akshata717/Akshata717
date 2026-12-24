@@ -1,7 +1,68 @@
-<h1 align="center">Hi 👋, I'm AK</h1>
-<h3 align="center">a uw cs student and varsity athlete</h3>
 
+<h1 align="center">Hi, I'm Akshata (AK) ✦</h1>
 
+<h3 align="center">
+  Computer Science Student @ University of Waterloo
+</h3>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  Building thoughtful software, one project at a time.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Software_Engineering-192943?style=for-the-badge&logoColor=C5D8EB" />
+  <img src="https://img.shields.io/badge/Frontend_Development-355477?style=for-the-badge&logoColor=C5D8EB" />
+  <img src="https://img.shields.io/badge/Product_Design-8EACCC?style=for-the-badge&logoColor=101A2C" />
+</p>
+
+---
+
+## ✦ About Me
+
+- 🎓 Computer Science student at the University of Waterloo
+- 💻 Interested in software engineering and frontend development
+- 🎨 Passionate about combining technology with thoughtful UX
+- 🌱 Always learning, building, and exploring new ideas
+
+## ✦ Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-192943?style=flat-square&logo=python&logoColor=C5D8EB" />
+  <img src="https://img.shields.io/badge/C-192943?style=flat-square&logo=c&logoColor=C5D8EB" />
+  <img src="https://img.shields.io/badge/JavaScript-192943?style=flat-square&logo=javascript&logoColor=C5D8EB" />
+  <img src="https://img.shields.io/badge/TypeScript-192943?style=flat-square&logo=typescript&logoColor=C5D8EB" />
+</p>
+
+**Tools & Frameworks**
+
+<p>
+  <img src="https://img.shields.io/badge/React-355477?style=flat-square&logo=react&logoColor=E8EFF7" />
+  <img src="https://img.shields.io/badge/HTML5-355477?style=flat-square&logo=html5&logoColor=E8EFF7" />
+  <img src="https://img.shields.io/badge/CSS3-355477?style=flat-square&logo=css3&logoColor=E8EFF7" />
+  <img src="https://img.shields.io/badge/Git-355477?style=flat-square&logo=git&logoColor=E8EFF7" />
+</p>
+
+## ✦ Currently Working On
+
+- 📖 Building a personal journaling application
+- 🚀 Contributing to Midnight Sun
+- 💡 Exploring projects focused on accessibility and technology
+
+## ✦ Let's Connect
+
+<p>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-192943?style=for-the-badge&logo=linkedin&logoColor=C5D8EB" />
+  </a>
+  <a href="YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/Portfolio-355477?style=for-the-badge&logo=googlechrome&logoColor=E8EFF7" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>✦ Always curious. Always creating. ✦</i>
+</p>

@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Software_Engineering-192943?style=for-the-badge&logoColor=C5D8EB" />
-  <img src="https://img.shields.io/badge/Frontend_Development-355477?style=for-the-badge&logoColor=C5D8EB" />
-  <img src="https://img.shields.io/badge/Product_Design-8EACCC?style=for-the-badge&logoColor=101A2C" />
+  <img src="https://img.shields.io/badge/Software_Development-192943?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_%26_Machine_Learning-355477?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Frontend_Development-8EACCC?style=for-the-badge" />
 </p>
 
 ---
 
 ## ✦ About Me
 
-- 🎓 Computer Science student at the University of Waterloo
+- 🎓 Computer Science student & Varsity Field Hockey Athlete at the University of Waterloo
 - 💻 Interested in software engineering and frontend development
 - 🎨 Passionate about combining technology with thoughtful UX
 - 🌱 Always learning, building, and exploring new ideas

@@ -6,7 +6,7 @@
 </h3>
 
 <p align="center">
-  Building thoughtful software, one project at a time.
+  a builder of all sorts. 
 </p>
 
 <p align="center">
@@ -20,9 +20,9 @@
 ## ✦ About Me
 
 - 🎓 Computer Science student & Varsity Field Hockey Athlete at the University of Waterloo
-- 💻 Interested in software engineering and frontend development
-- 🎨 Passionate about combining technology with thoughtful UX
-- 🌱 Always learning, building, and exploring new ideas
+- 💻 Exploring software development, AI & machine learning
+- 🎨 Interested in frontend development and creating intuitive user experiences
+- 🚀 Always curious, learning new technologies, and building things that make a difference
 
 ## ✦ Tech Stack
 
@@ -44,19 +44,14 @@
   <img src="https://img.shields.io/badge/Git-355477?style=flat-square&logo=git&logoColor=E8EFF7" />
 </p>
 
-## ✦ Currently Working On
-
-- 📖 Building a personal journaling application
-- 🚀 Contributing to Midnight Sun
-- 💡 Exploring projects focused on accessibility and technology
 
 ## ✦ Let's Connect
 
 <p>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/akshata-achal-k/">
     <img src="https://img.shields.io/badge/LinkedIn-192943?style=for-the-badge&logo=linkedin&logoColor=C5D8EB" />
   </a>
-  <a href="YOUR_PORTFOLIO_URL">
+  <a href="https://ak-portfolio-github-io.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-355477?style=for-the-badge&logo=googlechrome&logoColor=E8EFF7" />
   </a>
 </p>

@@ -59,5 +59,5 @@
 ---
 
 <p align="center">
-  <i>✦ Always curious. Always creating. ✦</i>
+  <i>✦✦✦</i>
 </p>
